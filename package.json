@@ -27,7 +27,7 @@
     "@angular/router": "^22.3.4",
     "@angular/ssr": "^22.3.2",
     "@fontsource/fraunces": "^5.3.2",
-    "@fontsource/mulish": "^5.3.1",
+    "@fontsource/mulish": "^6.0.1",
     "@lottiefiles/dotlottie-web": "^0.85.0",
     "express": "^5.3.0",
     "motion": "^15.0.3",
